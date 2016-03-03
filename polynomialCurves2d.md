@@ -1,4 +1,4 @@
-The polynomialCurves2d module of the MatGeom library provides functions for the manipulation of planar smooth curves that can be parameterized by polynomials for each x and y coordinate.
+The **polynomialCurves2d** module of the [[MatGeom|Home]] library provides functions for the manipulation of planar smooth curves that can be parameterized by polynomials for each x and y coordinate.
 
 A polynomial curve is represented by 3 row vectors:
 * the bounds of the parametrization
