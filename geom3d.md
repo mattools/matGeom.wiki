@@ -3,6 +3,7 @@ The **geom3d** module of the [[MatGeom|Home]] library provides functions for the
 ### Conventions and data representation
 
 Base format for primitives:
+
     Point:      [x0 y0 z0]
     Vector:     [dx dy dz]
     Line:       [x0 y0 z0 dx dy dz]
@@ -14,8 +15,7 @@ Base format for primitives:
     Cylinder:   [X1 Y1 Z1 X2 Y2 Z2 R]
     Box:        [xmin xmax ymin ymax zmin zmax]. Used for clipping shapes.
     
-    Polygons are represented by N-by-3 array of points, the last point is
-    not necessarily the same as the first one. Points must be coplanar.
+Polygons are represented by N-by-3 array of points, the last point is not necessarily the same as the first one. Points must be coplanar.
  
 Euler Angles are defined as follow:
 * PHI is the azimut, i.e. the angle of the projection on horizontal plane with the Ox axis, with value beween 0 and 180 degrees.
