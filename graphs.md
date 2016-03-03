@@ -1,4 +1,4 @@
-The graph module of the MatGeom library provides functions to easily create, process and display geometric graphs (geometric in the sense that nodes are associated to geometric position in 2D or 3D).
+The **graphs** module of the [[MatGeom|Home]] library provides functions to easily create, process and display geometric graphs (geometric in the sense that nodes are associated to geometric position in 2D or 3D). Manipulation of vertex list or edges may require functions from the [[geom2d]] module.
 
 ### Data structures
  
