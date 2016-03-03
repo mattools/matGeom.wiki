@@ -1,5 +1,7 @@
-The **geom2d** module of the [[MatGeom|Home]] library allows to process geometric planar shapes such as point sets, edges, straight lines, bounding boxes, conics (circles and ellipses)... Most functions works for planar shapes, but some ones have been extended to 3D or to any dimension.
- 
+The **geom2d** module of the [[MatGeom|Home]] library allows to process geometric planar shapes such as point sets, edges, straight lines, bounding boxes, conics (circles and ellipses)... Most functions works for planar shapes, but some ones have been extended to 3D or to any dimension. Other modules provide additional functions for specific shapes: [[polygons2d]], [[graphs]], [[polynomialCurves2d]].
+
+### Function list
+
 #### Points
     points2d              - Description of functions operating on points
     midPoint              - Middle point of two points or of an edge
