@@ -2,7 +2,7 @@ Welcome to the MatGeom Wiki!
 
 MatGeom is a Matlab library for geometric computing. It provides many functions for the creation, processing, display and analysis of geometric primitives such as polygons, polygonal meshes, point sets, geometric graphs, or smooth shapes such as ellipses or circles. 
 
-To install the library, with all sub-directories, run the script `installMatGeom.m`.
+To install the library, with all sub-directories, run the script `setupMatGeom.m`.
 
 The library is organised into several modules:
 
