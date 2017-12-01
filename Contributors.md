@@ -1,4 +1,4 @@
-This page aims at listing the contributors to the library.
+This page aims at listing the contributors to the library. Feel free to contact if you feel missing!
 
 ## Github contributors
 
@@ -16,5 +16,3 @@ May include people who wrote function(s) that was later adapted for MatGeom.
 * Songbai Ji: enhanced intersectLinePlane function
 * Yazan Ahed: originally wrote the 'enclosingCircle' function
 * "NS" contributed the 'interX', used in intersectPolylines function
-
-Feel free to contact if you feel missing!
