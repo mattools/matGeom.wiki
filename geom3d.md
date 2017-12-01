@@ -39,13 +39,13 @@ Euler Angles are defined as follow:
     normalizeVector3d         - Normalize a 3D vector to have norm equal to 1
     vectorNorm3d              - Norm of a 3D vector or of set of 3D vectors
     hypot3                    - Diagonal length of a cuboidal 3D box 
-    vectorCross3d             - Vector cross product faster than inbuilt MATLAB cross.
+    crossProduct3d            - Vector cross product faster than inbuilt MATLAB cross.
     vectorAngle3d             - Angle between two 3D vectors
     isParallel3d              - Check parallelism of two 3D vectors
     isPerpendicular3d         - Check orthogonality of two 3D vectors
     drawVector3d              - Draw vector at a given position
  
-  Angles
+#### Angles
     angles3d                  - Conventions for manipulating angles in 3D
     anglePoints3d             - Compute angle between three 3D points
     sphericalAngle            - Compute angle between points on the sphere
