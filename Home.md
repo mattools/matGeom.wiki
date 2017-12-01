@@ -13,5 +13,5 @@ The library is organised into several modules:
 * **[[geom3d]]**              - General function in 3D euclidean space
 * **[[meshes3d]]**            - Manipulation of 3D polygonal meshes
  
-Some functions are used by the **[MatImage library](http://github.com/dlegland/matImage)**, also available on GitHub
-(http://github.com/dlegland/matImage)
+Some functions are used by the **[MatImage library](http://github.com/mattools/matImage)**, also available on GitHub
+(http://github.com/mattools/matImage)
