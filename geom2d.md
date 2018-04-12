@@ -2,7 +2,7 @@ The **geom2d** module of the [[MatGeom|Home]] library allows to process geometri
 
 ### Function list
 
-#### Points
+#### [[Points|points2d]]
     points2d              - Description of functions operating on points
     midPoint              - Middle point of two points or of an edge
     circumCenter          - Circumcenter of three points
@@ -25,7 +25,7 @@ The **geom2d** module of the [[MatGeom|Home]] library allows to process geometri
     hausdorffDistance     - Hausdorff distance between two point sets
     nndist                - Nearest-neighbor distances of each point in a set
  
-#### Vectors
+#### [[Vectors|vectors2d]]
     vectors2d             - Description of functions operating on plane vectors
     createVector          - Create a vector from two points
     vectorNorm            - Compute norm of a vector, or of a set of vectors
@@ -36,7 +36,7 @@ The **geom2d** module of the [[MatGeom|Home]] library allows to process geometri
     transformVector       - Transform a vector with an affine transform
     rotateVector          - Rotate a vector by a given angle
  
-#### Straight lines
+#### [[Straight lines|lines2d]]
     lines2d               - Description of functions operating on planar lines
     createLine            - Create a straight line from 2 points, or from other inputs
     medianLine            - Create a median line between two points
