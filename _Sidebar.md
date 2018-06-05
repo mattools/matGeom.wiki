@@ -1,6 +1,6 @@
 **[[Home]]**
 
-**[[geom2d]]**
+* **[[geom2d]]**
 
 **[[polygons2d]]**
 
@@ -11,5 +11,7 @@
 **[[meshes3d]]**
 
 **[[graphs]]**
+
+**[[Coding conventions]]**
 
 **[[Contributors]]**
