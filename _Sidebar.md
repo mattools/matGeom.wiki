@@ -2,15 +2,15 @@
 
 * **[[geom2d]]**
 
-**[[polygons2d]]**
+* **[[polygons2d]]**
 
-**[[polynomialCurves2d]]**
+* **[[polynomialCurves2d]]**
 
-**[[geom3d]]**
+* **[[geom3d]]**
 
-**[[meshes3d]]**
+* **[[meshes3d]]**
 
-**[[graphs]]**
+* **[[graphs]]**
 
 **[[Coding conventions]]**
 
