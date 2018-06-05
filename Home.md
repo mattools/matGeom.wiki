@@ -15,3 +15,7 @@ The library is organised into several modules:
  
 Some functions are used by the **[MatImage library](http://github.com/mattools/matImage)**, also available on GitHub
 (http://github.com/mattools/matImage)
+
+# Contribute
+
+Please see the [[Coding conventions]]. The wiki also provides a list of [[Contributors]].
