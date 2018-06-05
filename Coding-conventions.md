@@ -36,6 +36,23 @@ The code should be rather "light". Some general guidelines:
 * semicolons are not necessary after "end" statements
 * semicolons are welcome after "return" statement (this is an instruction)
 
+** Structuration of code
+
+It is a good practice to write "functional blocs", composed of several lines, that focus on a specific task, together with a small comment describing the task.
+
+Control structures (for-loops, conditional tests...) are indented with four spaces. Tabulations have to be avoided, as they appear differently depending on the editors.
+
+It is better to avoid writing test or for-loops in a single line.
+
+Example:
+
+    % Data initialisation
+    data = zeros(1, N);
+    for i = 1:N
+        value = getInitValue(i);
+        data(i) = computeNewValue(value);
+    end
+
 # Function headers
 
 The first line contains the function declaration.
