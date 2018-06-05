@@ -36,7 +36,7 @@ The code should be rather "light". Some general guidelines:
 * semicolons are not necessary after "end" statements
 * semicolons are welcome after "return" statement (this is an instruction)
 
-** Structuration of code
+## Structuration of code
 
 It is a good practice to write "functional blocs", composed of several lines, that focus on a specific task, together with a small comment describing the task.
 
