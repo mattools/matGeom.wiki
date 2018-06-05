@@ -58,7 +58,7 @@ Example:
 The first line contains the function declaration.
 
 The second line is a comment that summarizes the function:
-* first contains function name in upper case (to facilitate inclusion in Contentq report)
+* first contains function name in upper case (to facilitate inclusion in Contents report)
 * then contains a short summary of the function, starting with an infinite verb, and starting with an upper case digit (again, to homogeneize Contents.m files)
 
 The remaining header contains a description of the function with one or more syntax(es). For each syntax, it is advised to 
