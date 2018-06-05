@@ -55,6 +55,8 @@ Example:
 
 # Function headers
 
+## General guidelines
+
 The first line contains the function declaration.
 
 The second line is a comment that summarizes the function:
@@ -68,6 +70,21 @@ Input and output arguments may be given in upper case, to facilitate their readi
 It is useful to give one or two (or more!) example use case.
 
 It is also useful to complete the "See Also" section.
+
+## Example
+
+Sample header for a function called "demoFunction":
+
+    function res = demoFunction(x, n)
+    %DEMOFUNCTION Compute a sample function of x and n
+    %
+    % RES = demoFunction(X, N)
+    % Computes the N-th power of the number X.
+    %
+    % RES = demoFunction(X, N, METHOD)
+    % Specifies the method to use. METHOD can be one of:
+    % 'normal': use the normal method
+    % 'optimized': use the optimized method
 
 # Help files
 
