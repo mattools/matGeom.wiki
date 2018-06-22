@@ -1,5 +1,13 @@
 Some coding conventions for the MatGeom project.
 
+##### Table of Contents  
+[File Names](#FileNames)  
+[Code](#Code)  
+[Function Headers](#FunctionHeaders)  
+[Help Files](#HelpFiles)  
+
+<a name="FileNames"/>
+
 # File names
 
 * no limitation in the size of file names
@@ -21,6 +29,8 @@ Some coding conventions for the MatGeom project.
 ## Test functions
 
 When performing unit tests, the convention is to prefix the name of the function under test by the prefix `test_`. This allows to include the name of the original function without case modification.
+
+<a name="Code"/>
 
 # Code
 
@@ -52,6 +62,8 @@ Example:
         value = getInitValue(i);
         data(i) = computeNewValue(value);
     end
+
+<a name="FunctionHeaders"/>
 
 # Function headers
 
@@ -85,6 +97,8 @@ Sample header for a function called "demoFunction":
     % Specifies the method to use. METHOD can be one of:
     % 'normal': use the normal method
     % 'optimized': use the optimized method
+
+<a name="HelpFiles"/>
 
 # Help files
 
