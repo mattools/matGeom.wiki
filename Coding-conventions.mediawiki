@@ -1,38 +1,31 @@
 Some coding conventions for the MatGeom project.
 
-##### Table of Contents  
-[File Names](#FileNames)  
-[Code](#Code)  
-[Function Headers](#FunctionHeaders)  
-[Help Files](#HelpFiles)  
 
-<a name="FileNames"/>
+__TOC__
 
-# File names
+== File names ==
 
 * no limitation in the size of file names
 * extension is ".m".
 
-## Functions
+=== Functions ===
 
 * Function names use lower camel case: start with a lower case, words are separated by upper case. Example: `myTinyFunction.m`
 * Function names may use a prefix to better identify a functional group. Example: `meshXXX` indicates a function [[operating on a mesh|meshes3d]].
 * Function names should start by verbs. Examples: `drawPoint`, `clipPolygon`, `smoothMesh`... When the function consists in computing a property from a data structure, a name ccan be used. Example: `polygonArea`, `meshCentroid`
 
-## Classes
+=== Classes ===
 
 (not used for the moment, but in case of future use)
 
 * Class names use upper camel case: MyClassName.
 * Class methods are either verbs, or substattive, to avoid repetitive "getXXX" functions.
 
-## Test functions
+=== Test functions ===
 
 When performing unit tests, the convention is to prefix the name of the function under test by the prefix `test_`. This allows to include the name of the original function without case modification.
 
-<a name="Code"/>
-
-# Code
+== Code ==
 
 The code should be rather "light". Some general guidelines:
 * one instruction per line if possible
@@ -41,12 +34,12 @@ The code should be rather "light". Some general guidelines:
 * parens may be avoided when possible
 * no space between function name and opening paren
 
-## Punctuations
+=== Punctuations ===
 
 * semicolons are not necessary after "end" statements
 * semicolons are welcome after "return" statement (this is an instruction)
 
-## Structuration of code
+=== Structuration of code ===
 
 It is a good practice to write "functional blocs", composed of several lines, that focus on a specific task, together with a small comment describing the task.
 
@@ -63,11 +56,9 @@ Example:
         data(i) = computeNewValue(value);
     end
 
-<a name="FunctionHeaders"/>
+== Function headers ==
 
-# Function headers
-
-## General guidelines
+=== General guidelines ===
 
 The first line contains the function declaration.
 
@@ -83,7 +74,7 @@ It is useful to give one or two (or more!) example use case.
 
 It is also useful to complete the "See Also" section.
 
-## Example
+=== Example ===
 
 Sample header for a function called "demoFunction":
 
@@ -98,14 +89,13 @@ Sample header for a function called "demoFunction":
     % 'normal': use the normal method
     % 'optimized': use the optimized method
 
-<a name="HelpFiles"/>
-
-# Help files
+== Help files ==
 
 Some files are used to gather information about functions that work on similar data structures, and can be seen as "sub-sections" of the Contents.m located in the same directory. For example, the `lines2d.m` describes functions operating on straight lines, rays and line segments.
 
 For these files, as well as the `Contents.m` files, it is useful to add a command `help(mfilename)`. Then the help is displayed if ones tries to run the file.
 
-# Links
+== Links ==
+
 * [Matlab Programing Style Guidelines](http://www.datatool.com/downloads/matlab_style_guidelines.pdf)
 
