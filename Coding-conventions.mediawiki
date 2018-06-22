@@ -11,7 +11,7 @@ __TOC__
 === Functions ===
 
 * Function names use lower camel case: start with a lower case, words are separated by upper case. Example: `myTinyFunction.m`
-* Function names may use a prefix to better identify a functional group. Example: `meshXXX` indicates a function [[operating on a mesh|meshes3d]].
+* Function names may use a prefix to better identify a functional group. Example: `meshXXX` indicates a function [[meshes3d|operating on a mesh]].
 * Function names should start by verbs. Examples: `drawPoint`, `clipPolygon`, `smoothMesh`... When the function consists in computing a property from a data structure, a name ccan be used. Example: `polygonArea`, `meshCentroid`
 
 === Classes ===
@@ -97,5 +97,5 @@ For these files, as well as the `Contents.m` files, it is useful to add a comman
 
 == Links ==
 
-* [Matlab Programing Style Guidelines](http://www.datatool.com/downloads/matlab_style_guidelines.pdf)
+* [http://www.datatool.com/downloads/matlab_style_guidelines.pdf Matlab Programing Style Guidelines]
 
