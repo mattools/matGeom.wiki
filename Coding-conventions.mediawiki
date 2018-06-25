@@ -98,4 +98,4 @@ For these files, as well as the `Contents.m` files, it is useful to add a comman
 == Links ==
 
 * [http://www.datatool.com/downloads/matlab_style_guidelines.pdf Matlab Programing Style Guidelines]
-
+* [https://fr.mathworks.com/matlabcentral/fileexchange/45047-matlab-style-guidelines-cheat-sheet Matlab Style Guidelines Cheat Sheet] (Jakob Nikolson)
