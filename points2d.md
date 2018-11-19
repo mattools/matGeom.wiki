@@ -30,3 +30,6 @@ Example:
     nndist                - Nearest-neighbor distances of each point in a set
     transformPoint        - Transform a point with an affine transform
     drawPoint             - Draw the point on the axis.
+
+### See Also
+* [[vectors2d]]
