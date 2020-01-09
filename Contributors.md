@@ -1,4 +1,4 @@
-This page aims at listing the contributors to the library. Feel free to contact if you feel missing!
+This page aims at listing the contributors to the library. Feel free to contact if you think you are missing!
 
 ## Github contributors
 
