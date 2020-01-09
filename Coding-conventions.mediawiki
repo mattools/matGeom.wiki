@@ -12,14 +12,14 @@ __TOC__
 
 * Function names use lower camel case: start with a lower case, words are separated by upper case. Example: `myTinyFunction.m`
 * Function names may use a prefix to better identify a functional group. Example: `meshXXX` indicates a function [[meshes3d|operating on a mesh]].
-* Function names should start by verbs. Examples: `drawPoint`, `clipPolygon`, `smoothMesh`... When the function consists in computing a property from a data structure, a name ccan be used. Example: `polygonArea`, `meshCentroid`
+* Function names should start by verbs. Examples: `drawPoint`, `clipPolygon`, `smoothMesh`... When the function consists in computing a property from a data structure, a name can be used. Example: `polygonArea`, `meshCentroid`
 
 === Classes ===
 
 (not used for the moment, but in case of future use)
 
 * Class names use upper camel case: MyClassName.
-* Class methods are either verbs, or substattive, to avoid repetitive "getXXX" functions.
+* Class methods are either verbs, or substantive, to avoid repetitive "getXXX" functions.
 
 === Test functions ===
 
