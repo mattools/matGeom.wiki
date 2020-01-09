@@ -13,6 +13,7 @@ __TOC__
 * Function names use lower camel case: start with a lower case, words are separated by upper case. Example: `myTinyFunction.m`
 * Function names may use a prefix to better identify a functional group. Example: `meshXXX` indicates a function [[meshes3d|operating on a mesh]].
 * Function names should start by verbs. Examples: `drawPoint`, `clipPolygon`, `smoothMesh`... When the function consists in computing a property from a data structure, a name can be used. Example: `polygonArea`, `meshCentroid`
+* Conversion functions use 'To' between radicals. Ex: `ellipseToPolygon`, `edgeToLine`, `circleArcToPolyline`...
 
 === Classes ===
 
@@ -60,6 +61,7 @@ Example:
 
 === General guidelines ===
 
+====Header line====
 The first line contains the function declaration.
 
 The second line is a comment that summarizes the function:
@@ -67,13 +69,20 @@ The second line is a comment that summarizes the function:
 * it contains a short summary of the function, starting with an infinite verb, and starting with an upper case digit (to homogeneize Contents.m files)
 * first header line should finish by a dot.
 
+====Syntax====
+
 The remaining header contains a description of the function with one or more syntax(es). For each syntax, it is advised to 
 give a typical command line, then the explanations after a line break. Explanations uses conjugate verbs.
-Input and output arguments may be given in upper case, to facilitate their reading. 
+Input and output arguments may be given in upper case, to facilitate their reading, and avoid possible ambiguities with function names.
+
+====Other fields====
 
 It is useful to give one or two (or more!) example use case.
 
 It is also useful to complete the "See Also" section.
+
+====Authoring information====
+After the header (separated by a blank line), the file may contain additional information such as the name of author, with date of creation. It may also contains author affiliation (company ...), and date of last  revision.
 
 === Example ===
 
