@@ -63,8 +63,9 @@ Example:
 The first line contains the function declaration.
 
 The second line is a comment that summarizes the function:
-* first contains function name in upper case (to facilitate inclusion in Contents report)
-* then contains a short summary of the function, starting with an infinite verb, and starting with an upper case digit (again, to homogeneize Contents.m files)
+* it may start by function name in upper case (to facilitate inclusion in Contents report)
+* it contains a short summary of the function, starting with an infinite verb, and starting with an upper case digit (to homogeneize Contents.m files)
+* first header line should finish by a dot.
 
 The remaining header contains a description of the function with one or more syntax(es). For each syntax, it is advised to 
 give a typical command line, then the explanations after a line break. Explanations uses conjugate verbs.
@@ -79,7 +80,7 @@ It is also useful to complete the "See Also" section.
 Sample header for a function called "demoFunction":
 
     function res = demoFunction(x, n)
-    %DEMOFUNCTION Compute a sample function of x and n
+    % Compute a sample function of x and n.
     %
     % RES = demoFunction(X, N)
     % Computes the N-th power of the number X.
