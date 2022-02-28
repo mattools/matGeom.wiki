@@ -16,7 +16,6 @@ The **geom2d** module of the [[MatGeom|Home]] library allows to process geometri
  
 #### Point Sets
     clipPoints            - Clip a set of points by a box
-    centroid              - Compute centroid (center of mass) of a set of points
     boundingBox           - Bounding box of a set of points
     angleSort             - Sort points in the plane according to their angle to origin
     findClosestPoint      - Find index of closest point in an array
@@ -24,6 +23,8 @@ The **geom2d** module of the [[MatGeom|Home]] library allows to process geometri
     mergeClosePoints      - Merge points that are closer than a given distance
     hausdorffDistance     - Hausdorff distance between two point sets
     nndist                - Nearest-neighbor distances of each point in a set
+
+*  [[centroid]]           - Compute centroid (center of mass) of a set of points.
  
 #### [[Vectors|vectors2d]]
     vectors2d             - Description of functions operating on plane vectors
