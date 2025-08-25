@@ -10,7 +10,7 @@ Others arrays may sometimes be used:
 * FACES, which contains indices of vertices of each face (either a double array, or a cell array)
 * CELLS, which contains indices of faces of each cell.
  
-An alternative representation is to use a structure, with fields:
+An alternative representation is to use a `struct`, containing at least the two fields:
 * 'nodes'
 * 'edges'
 corresponding to the data described above.
@@ -21,9 +21,9 @@ Caution: this type of data structure is easy to create and to manage, but may be
  
 Graphs are usually considered as non-oriented in this package.
  
-### Function list
+### Creation of graphs
  
-#### Graph creation
+#### Graphs from point sets
     delaunayGraph              - Graph associated to Delaunay triangulation of input points
     euclideanMST               - Build euclidean minimal spanning tree of a set of points
     prim_mst                   - Minimal spanning tree by Prim's algorithm
@@ -31,28 +31,22 @@ Graphs are usually considered as non-oriented in this package.
     relativeNeighborhoodGraph  - Relative Neighborhood Graph of a set of points
     gabrielGraph               - Gabriel Graph of a set of points
  
+#### Voronoi Graphs
+    voronoi2d                  - Compute a voronoi diagram as a graph structure
+    boundedVoronoi2d           - Return a bounded voronoi diagram as a graph structure
+    centroidalVoronoi2d        - Centroidal Voronoi tesselation within a polygon
+    boundedCentroidalVoronoi2d - Create a 2D Centroidal Voronoi Tesselation in a box
+    cvtUpdate                  - Update germs of a CVT with given points
+    cvtIterate                 - Update germs of a CVT using random points with given density
+ 
 #### Create graph from images
     imageGraph                 - Create equivalent graph of a binary image
-    boundaryGraph              - Get boundary of image as a graph
-    gcontour2d                 - Creates contour graph of a 2D binary image.
-    gcontour3d                 - Create contour graph of a 3D binary image.
+    imageBoundaryGraph         - Get boundary of image as a graph
  
-#### Graph information
-    grNodeDegree               - Degree of a node in a (undirected) graph
-    grNodeInnerDegree          - Inner degree of a node in a graph
-    grNodeOuterDegree          - Outer degree of a node in a graph
-    grAdjacentNodes            - Find list of nodes adjacent to a given node
-    grAdjacentEdges            - Find list of edges adjacent to a given node
-    grOppositeNode             - Return opposite node in an edge
-    grLabel                    - Associate a label to each connected component of the graph
- 
-#### Graph management (low level operations)
-    grRemoveNode               - Remove a node in a graph
-    grRemoveNodes              - Remove several nodes in a graph
-    grRemoveEdge               - Remove an edge in a graph.
-    grRemoveEdges              - Remove several edges from a graph
- 
+### Operations on graphs
+
 #### Graph processing (general applications)
+    adjacencyListToEdges       - Convert an adjacency list to an edge array.
     pruneGraph                 - Remove all edges with a terminal vertex
     mergeGraphs                - Merge two graphs, by adding nodes, edges and faces lists. 
     grMergeNodes               - Merge two (or more) nodes in a graph.
@@ -89,18 +83,27 @@ Graphs are usually considered as non-oriented in this package.
     grFaceToPolygon            - Compute the polygon corresponding to a graph face
     graph2Contours             - Convert a graph to a set of contour curves
  
-#### Voronoi Graphs
-    voronoi2d                  - Compute a voronoi diagram as a graph structure
-    boundedVoronoi2d           - Return a bounded voronoi diagram as a graph structure
-    centroidalVoronoi2d        - Centroidal Voronoi tesselation within a polygon
-    boundedCentroidalVoronoi2d - Create a 2D Centroidal Voronoi Tesselation in a box
-    cvtUpdate                  - Update germs of a CVT with given points
-    cvtIterate                 - Update germs of a CVT using random points with given density
+### Graph Edition
+
+#### Graph information
+    grNodeDegree               - Degree of a node in a (undirected) graph
+    grNodeInnerDegree          - Inner degree of a node in a graph
+    grNodeOuterDegree          - Outer degree of a node in a graph
+    grAdjacentNodes            - Find list of nodes adjacent to a given node
+    grAdjacentEdges            - Find list of edges adjacent to a given node
+    grOppositeNode             - Return opposite node in an edge
+    grLabel                    - Associate a label to each connected component of the graph
  
-#### Graph display
+#### Graph management (low level operations)
+    grRemoveNode               - Remove a node in a graph
+    grRemoveNodes              - Remove several nodes in a graph
+    grRemoveEdge               - Remove an edge in a graph.
+    grRemoveEdges              - Remove several edges from a graph
+ 
+### Graph display
     drawGraph                  - Draw a graph, given as a set of vertices and edges
     drawGraphEdges             - Draw edges of a graph
-    drawGraphFaces             - Draw faces of a graph
+    fillGraphFaces             - Fill faces of a graph
     drawDigraph                - Draw a directed graph, given as a set of vertices and edges
     drawDirectedEdges          - Draw edges with arrow indicating direction
     drawEdgeLabels             - Draw values associated to graph edges
@@ -108,7 +111,7 @@ Graphs are usually considered as non-oriented in this package.
     drawSquareMesh             - Draw a 3D square mesh given as a graph
     patchGraph                 - Transform 3D graph (mesh) into a patch handle
  
-#### Input/Output
+### Input/Output
     readGraph                  - Read a graph from a text file
     writeGraph                 - Write a graph to an ascii file
  
